@@ -1,0 +1,382 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #F0E6F6;
+
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #FFFFFF;
+    height: 60px;
+    color: #493B50;
+    padding: 0px 25px;
+}
+
+header h1 {
+    font-size: 20px;
+}
+
+header nav {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+header nav #icone {
+    display: none;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+header nav ul a {
+    text-decoration: none;
+    color: #493B50;
+}
+
+/* main {
+    display: flex;
+    flex-direction: column;
+    margin: 0px auto;
+    padding: 0px 40px;
+    width: 70%; 
+} */
+
+main p {
+    color: #4a414e;
+}
+
+main h4 {
+    color: #493B50;
+}
+
+main h3 {
+    color: #493B50
+}
+
+main .hero {
+    /* margin-top: 40px; */
+    /* margin-bottom: 20px; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    max-width: 900px;
+    margin: auto;
+    padding: 25px 40px;
+}
+
+main .hero .introduction {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+main .hero .introduction h2 {
+    width: 200px;
+    color: #422b4e;
+}
+
+main .hero .introduction button {
+    width: 150px;
+    padding: 9px 0px;
+    background-color: #80549A;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    font-weight: bold;
+}
+
+main .hero .container_code {
+    border: none;
+    display: flex;
+    background-color: #F8BBD0;
+    border-radius: 4px;
+    box-shadow: #a99e9e 1px 0px 2px 0px;
+}
+
+main .hero .container_code .col_code {
+    width: 5px;
+    background-color: #702D43;
+    border-radius: 4px 0px 0px 4px;
+}
+
+main .hero .container_code .content_code {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+    color: #75677B;
+
+}
+
+main .modules {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 900px;
+    margin: auto;
+    padding: 25px 40px;
+}
+
+main .modules .cards {
+    /* display: flex; */
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+main .modules .cards .card {
+    /* width: 33%; */
+    width: 100%;
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: #a99e9e 1px 0px 2px 0px;
+}
+
+main .modules .cards .card .col {
+    height: 5px;
+    background-color: #B68ACD;
+    border-radius: 5px 5px 0px 0px;
+}
+
+main .modules .cards .card .content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+}
+
+main .projets {
+    display: flex;
+    flex-direction: column;
+    /* gap: 15px; */
+    background-color: #f1d7dd;
+    /* max-width: 900px; */
+    padding: 25px 0px;
+}
+
+main .projets .mes_projet {
+    display: flex;
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    /* padding: 25px 0px; */
+}
+
+
+/* main .projets{
+    background-color: #f1d7dd;
+} */
+/* .projets{
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 20px;
+} 
+ main .section2 .projets{
+    max-width: 100%;
+    margin: auto;
+ } */
+main .projets .cards {
+    display: flex;
+    width: 100%;
+    gap: 15px;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 25px 0px;
+}
+
+main .projets .cards .card {
+    width: 33%;
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: #a99e9e 1px 0px 2px 0px;
+}
+
+main .projets .cards .card .col {
+    height: 5px;
+    background-color: #EFA3B5;
+    border-radius: 5px 5px 0px 0px;
+}
+
+main .projets .cards .card .content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+}
+
+main .projets .cards .card .content .liens a {
+    text-decoration: none;
+    background-color: #B68ACD;
+    color: #fff;
+    border-radius: 10px;
+    padding: 2px 8px;
+    font-size: small;
+}
+
+main .contacts {
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    gap: 10px;
+    max-width: 900px;
+    margin: auto;
+    padding: 25px 40px;
+}
+
+main .contacts form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+main .contacts textarea {
+    border: 1px solid #ce95ef;
+    border-radius: 6px;
+    height: 100px;
+}
+
+main .contacts input[type=text] {
+    border: 1px solid #ce95ef;
+    border-radius: 6px;
+    height: 30px;
+}
+
+main .contacts input[type=email] {
+    border: 1px solid #ce95ef;
+    border-radius: 6px;
+    height: 30px;
+}
+
+main .contacts input[type="submit"] {
+    width: 80px;
+    padding: 5px;
+    background-color: #80549A;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    font-weight: bold;
+
+}
+
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #FFFFFF;
+    height: 60px;
+    color: #493B50;
+    padding: 0px 25px;
+    font-size: small;
+}
+
+/* media query */
+
+@media screen and (max-width:768px) {
+
+    /* header {
+        display: block;
+        text-align: center;
+    } */
+    header nav #icone {
+        display: flex;
+    }
+
+    header nav ul {
+        display: none;
+    }
+
+    main .hero {
+        /* display: block; */
+        max-width: 600px;
+    }
+
+    main .modules {
+        max-width: 600px;
+    }
+
+    main .modules .cards {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    main .projets .mes_projet {
+        max-width: 600px;
+    }
+
+    /* main .projets .cards{
+        max-width: 600px;
+    } */
+    main .projets .cards {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        /* width: 100%; */
+        max-width: 600px;
+    }
+
+    main .projets .cards .card {
+        width: 100%;
+    }
+
+    main .contacts {
+        max-width: 600px;
+    }
+}
+
+@media screen and (max-width:480px) {
+    header {
+        padding: 0px 5px;
+    }
+
+    header nav #icone {
+        display: flex;
+    }
+
+    header nav ul {
+        display: none;
+    }
+
+    main .hero {
+        display: block;
+        gap: 10px;
+        padding: 20px 5px;
+    }
+
+    main .modules {
+        padding: 20px 5px;
+    }
+
+    main .modules .cards {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    main .projets {
+        padding: 20px 5px;
+    }
+
+    main .projets .cards {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        width: 100%;
+    }
+
+    main .projets .cards .card {
+        width: 100%;
+    }
+
+    main .contacts {
+        padding: 20px 5px;
+    }
+}
